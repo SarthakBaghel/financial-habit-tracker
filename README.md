@@ -9,6 +9,7 @@ WealthTrack is a full-stack personal-finance application for students and young 
 | Resource | Link |
 | --- | --- |
 | Live application | [financial-habit-tracker-client.vercel.app](https://financial-habit-tracker-client.vercel.app) |
+| Demo video | [Watch the WealthTrack demo](https://drive.google.com/file/d/1AfYcUxLDKbHN_jh9sqqt4yTcfTkgCi23/view?usp=sharing) |
 | API health check | [financial-habit-tracker.onrender.com/api/health](https://financial-habit-tracker.onrender.com/api/health) |
 | GitHub repository | [SarthakBaghel/financial-habit-tracker](https://github.com/SarthakBaghel/financial-habit-tracker) |
 | Complete project report | This `README.md` |
